@@ -10,6 +10,8 @@ Script Purpose :
 Warning : 
   Running this script will drop the entire 'DataWarehouse' after checking if it already exists.
   All the data in the database will be permanently deleted. Proceed with caution and ensure you have proper backups before running this script.
+========================================================
+*/
 
 USE master;
 GO
@@ -27,7 +29,6 @@ CREATE DATABASE DataWarehouse
 
 USE DataWarehouse
 GO
-
 --Create Schemas (we have bronze, silver and gold layer, so creating schema for every layer)
 CREATE SCHEMA bronze;
 GO
@@ -37,7 +38,6 @@ GO
 
 CREATE SCHEMA gold;
 GO
--- GO-seperate batches when wirking with multiple SQL statements
 
 
 
